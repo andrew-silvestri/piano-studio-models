@@ -25,3 +25,19 @@ The program downloads these files when you transcribe audio for the first time. 
 
 `onnxruntime.dll` is ONNX Runtime 1.31.1 by Microsoft, MIT licence. Its licence and its third-party notices are in
 `onnxruntime/LICENSE` and `onnxruntime/ThirdPartyNotices.txt` of this repository. The file is not changed.
+
+## Release piano-v1
+
+| File | Size | SHA-256 | What it is |
+|---|---|---|---|
+| `accurate-salamander-v6.2.zip` | 795,261,624 bytes | `14b6e4265130b4175287d302a2f824961462ccee688085896c35fab2588766b8` | The default piano sound: Accurate-Salamander Grand Piano V6.2, 48 kHz, 24 bit, FLAC, SFZ (a stored zip) |
+
+The program downloads this file at its first start. It checks the SHA-256 and unpacks the zip into its sound folder.
+
+## Credit and licence of the piano sound
+
+- Piano samples: Accurate-Salamander Grand Piano by Chisato Yamauchi
+  (https://www.ir.isas.jaxa.jp/~cyamauch/AccurateSalamander/), a remaster of Salamander Grand Piano by Alexander Holm.
+- Licence: CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/), the same as the original.
+- The changes to the original samples are listed in `README.txt` in the zip (by the Accurate-Salamander project). We do not
+  change the files. The zip adds `CREDIT.txt`.
